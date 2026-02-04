@@ -16,7 +16,7 @@ El proyecto UXIA se trata de un sistema de acompañamiento por exposiciones basa
 ---
 
 ## Autores
-- **David**
-- **Denis**
+- [**David Bargados**](https://github.com/Barg0s)
+- [**Denis Fernandez**](https://github.com/DenisFV05)
 
 ---
