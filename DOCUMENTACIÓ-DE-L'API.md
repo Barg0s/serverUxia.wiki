@@ -66,7 +66,7 @@ Authorization: Bearer <token>
 
 ---
 
-### 📱 Registro y Validación (App Móvil)
+### Registro y Validación (App Móvil)
 
 #### `POST /api/registrar`
 
@@ -154,7 +154,7 @@ Authorization: Bearer <api_key>
 
 ---
 
-### 🖼️ Análisis de Imágenes (IA)
+### Análisis de Imágenes (IA)
 
 #### `POST /api/analitzar-imatge`
 
