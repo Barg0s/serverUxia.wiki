@@ -7,3 +7,44 @@ El projecte UXIA es tracta d’un sistema ­d’acompanyament per exposicions ba
 ## DIAGRAMA DE LA BD
 <img width="1053" height="514" alt="image" src="https://github.com/user-attachments/assets/a5fd1187-c089-43ba-9280-a262365b5865" />
 
+## DESCRIPCIO DE LES TAULES
+### Tabla `Users`
+
+Almacena usuarios del sistema (tanto administradores como usuarios móviles).
+
+| Campo        | Tipo    | Descripción                                            |
+| :----------- | :------ | :------------------------------------------------------ |
+| `id`       | INTEGER | Identificador único, auto-incremental                  |
+| `nickname` | STRING  | Nombre visible del usuario                              |
+| `email`    | STRING  | Correo electrónico (único), usado para login de admin |
+| `password` | STRING  | Contraseña hasheada                                    |
+| `telefon`  | STRING  | Número de teléfono para validación                   |
+| `role`     | ENUM    | `admin` (acceso total) o `normal` (usuario móvil)  |
+| `api_key`  | STRING  | Token de sesión activo                                 |
+| `validat`  | BOOLEAN | `true` si el usuario ha validado su teléfono         |
+| `tos`      | BOOLEAN | `true` si ha aceptado términos de servicio           |
+
+### Tabla `AnalysisRequests`
+
+Registra las solicitudes de análisis de imagen enviadas por usuarios.
+
+| Campo         | Tipo     | Descripción                       |
+| :------------ | :------- | :--------------------------------- |
+| `id`        | INTEGER  | Identificador único               |
+| `userId`    | INTEGER  | FK → Users.id (quién solicitó)  |
+| `imageId`   | STRING   | Ruta o UUID de la imagen analizada |
+| `timestamp` | DATETIME | Momento de la solicitud            |
+
+### Tabla `Responses`
+
+Almacena las respuestas del modelo de IA para cada análisis.
+
+| Campo              | Tipo    | Descripción                    |
+| :----------------- | :------ | :------------------------------ |
+| `id`             | INTEGER | Identificador único            |
+| `requestId`      | INTEGER | FK → AnalysisRequests.id       |
+| `description`    | TEXT    | Descripción generada por la IA |
+| `tags`           | TEXT    | Etiquetas en formato JSON       |
+| `processingTime` | STRING  | Tiempo que tardó el análisis  |
+| `modelUsed`      | STRING  | Modelo de IA utilizado          |
+
