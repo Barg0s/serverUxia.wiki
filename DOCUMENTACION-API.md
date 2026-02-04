@@ -4,7 +4,6 @@
 
 `POST /api/admin/usuaris/login`
 Login para administradores:
-**Request:**
 
 ```json
 {
