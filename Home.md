@@ -10,8 +10,8 @@ El proyecto UXIA se trata de un sistema de acompañamiento por exposiciones basa
 ---
 
 ## Contenido de la Wiki
-- [Documentacion del Servidor](https://github.com/Barg0s/serverUxia/wiki/DOCUMENTACIÓ-DEL-SERVIDOR)
-- [Documentacion de la API](https://github.com/Barg0s/serverUxia/wiki/DOCUMENTACIÓ-DE-L'API)
+- [Documentacion del Servidor](https://github.com/Barg0s/serverUxia/wiki/DOCUMENTACION-DEL-SERVIDOR)
+- [Documentacion de la API](https://github.com/Barg0s/serverUxia/wiki/DOCUMENTACION-API)
 
 ---
 
