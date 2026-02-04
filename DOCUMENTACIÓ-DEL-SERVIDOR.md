@@ -1,6 +1,6 @@
 ## ARQUITECTURA GENERAL
 
-El projecte UXIA es tracta d’un sistema ­d’acompanyament per exposicions basat en un dispositiu wearable, en aquest cas unes ulleres intel·ligents que disposaran de càmera i altaveus, per tal que ens vagi explicant què estem veient. La imatge de la càmera s’enviarà, mitjançant una app mòbil, als servidors del centre, on disposem de motors de IA
+El proyecto UXIA se trata de un sistema de acompañamiento por exposiciones basado en un dispositivo wearable, en este caso unas gafas inteligentes que dispondrán de cámara y altavoces, para que nos vaya explicando lo que estamos viendo. La imagen de la cámara se enviará, mediante una app móvil, a los servidores del centro, donde disponemos de motores de IA
 
 <img width="918" height="618" alt="image" src="https://github.com/user-attachments/assets/ec5002b7-c5e0-492b-bfaf-423350f7b68b" />
 
